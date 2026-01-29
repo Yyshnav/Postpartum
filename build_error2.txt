@@ -1,0 +1,46 @@
+﻿
+Running Gradle task 'assembleDebug'...                          
+flutter : 
+At line:1 char:1
++ flutter build apk 
+--debug 2>&1 | Out-File 
+-FilePath 
+build_error2.txt  ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified  
+  : (:String) [], Rem   
+ oteException
+    + FullyQualifiedErr 
+   orId : NativeComman  
+  dError
+ 
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+The supplied javaHome 
+seems to be invalid. I 
+cannot find the java 
+executable. Tried 
+location: C:\Program 
+Files\Android\Android 
+Studio\jbr\bin\java.exe
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+
+* Get more help at 
+https://help.gradle.org
+Running Gradle task 'assembleDebug'...                           1,293ms
+Gradle task 
+assembleDebug failed 
+with exit code 1
